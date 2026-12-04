@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="The student hub for Enloe.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <title>enloemore</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="enloemore home">
+        <span class="brand-mark">e</span><span>enloe<span class="brand-light">more</span></span>
+      </a>
+      <button class="install-btn" id="installBtn" hidden>Install app</button>
+      <div class="avatar" aria-label="Profile">E</div>
+    </header>
+
+    <main id="main">
+      <section class="page active" id="homePage">
+        <div class="hero">
+          <div class="eyebrow">YOUR SCHOOL, IN ONE PLACE</div>
+          <h1>What's happening<br><span>at Enloe?</span></h1>
+          <p>Your quick stop for lunch, school life, and everything in between.</p>
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="hero-sticker">✳</div>
+        </div>
+        <div class="section-heading"><div><span class="eyebrow">THE DAILY CHECK-IN</span><h2>Today's snapshot</h2></div><span class="live-dot">● TODAY</span></div>
+        <div class="snapshot-grid">
+          <button class="snapshot-card lunch-card" data-page="lunch"><span class="card-icon">🍽️</span><span class="card-label">LUNCH</span><strong>What's cooking?</strong><small>See today's menu</small><span class="card-arrow">↗</span></button>
+          <button class="snapshot-card social-card" data-page="social"><span class="card-icon">💬</span><span class="card-label">SOCIAL</span><strong>Student corner</strong><small>See what's being talked about</small><span class="card-arrow">↗</span></button>
+        </div>
+        <div class="notice">
+          <div class="notice-icon">✦</div><div><strong>Welcome to enloemore</strong><p>A student-first hub made for the Enloe community. More features are on the way.</p></div>
+        </div>
+        <div class="section-heading"><div><span class="eyebrow">QUICK LINKS</span><h2>Jump back in</h2></div></div>
+        <div class="quick-links">
+          <button data-page="lunch"><span>🥗</span> Lunch menu <b>→</b></button>
+          <button data-page="social"><span>🗣️</span> Social <b>→</b></button>
+          <button data-page="profile"><span>⚙️</span> Your profile <b>→</b></button>
+        </div>
+      </section>
+
+      <section class="page" id="lunchPage">
+        <div class="page-intro"><span class="eyebrow">WHAT'S ON THE MENU?</span><h1>Lunch <span>lineup.</span></h1><p>Find out what's being served at Enloe.</p></div>
+        <div class="empty-state">
+          <div class="empty-emoji">🥪</div><span class="status-pill">MENU CONNECTION NEEDED</span>
+          <h2>Today's menu is not connected yet.</h2>
+          <p>Enloe's menu is provided through MealViewer. This version won't guess or make up meals. Once the school's official menu feed is confirmed, it can appear here automatically.</p>
+          <a class="text-link" href="https://schools.mealviewer.com/results/wake%20county" target="_blank" rel="noreferrer">Open Wake County menus ↗</a>
+        </div>
+        <p class="tiny-note">Menu information can change. Check the school's official menu for the latest details.</p>
+      </section>
+
+      <section class="page" id="socialPage">
+        <div class="page-intro"><span class="eyebrow">THE STUDENT SIDE</span><h1>Enloe <span>Social.</span></h1><p>A place for the school community to connect.</p></div>
+        <div class="notice"><div class="notice-icon">🛡️</div><div><strong>Social is in preview</strong><p>Shared posts need a secure backend, moderation, and reporting tools before students can post publicly.</p></div></div>
+        <div class="social-preview">
+          <div class="feed-head"><strong>Community board</strong><span class="status-pill">PREVIEW</span></div>
+          <div class="post"><div class="post-avatar purple">?</div><div><strong>What's one thing new students should know?</strong><p>Share tips, school info, and helpful recommendations when posting is enabled.</p><small>Preview prompt · Not a live post</small></div></div>
+          <div class="post"><div class="post-avatar orange">✦</div><div><strong>What should we add next?</strong><p>More school tools, event updates, clubs, or something else?</p><small>Preview prompt · Not a live post</small></div></div>
+        </div>
+      </section>
+
+      <section class="page" id="profilePage">
+        <div class="page-intro"><span class="eyebrow">MAKE IT YOURS</span><h1>Your <span>space.</span></h1><p>Settings and app information.</p></div>
+        <div class="profile-card"><div class="profile-big">E</div><div><strong>Enloe student</strong><p>Your profile features are coming soon.</p></div></div>
+        <div class="settings-list">
+          <div><span>📲</span><div><strong>Install enloemore</strong><small>Add it to your phone's home screen.</small></div><button id="profileInstall">Install</button></div>
+          <div><span>🔔</span><div><strong>Notifications</strong><small>School updates can be added later.</small></div><em>Coming soon</em></div>
+          <div><span>🔒</span><div><strong>Privacy</strong><small>No account or personal data is collected in this demo.</small></div><em>Preview</em></div>
+        </div>
+        <p class="tiny-note">enloemore is an independent student project and is not an official Wake County Public School System app.</p>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item selected" data-page="home"><span>⌂</span><small>Home</small></button>
+      <button class="nav-item" data-page="lunch"><span>♨</span><small>Lunch</small></button>
+      <button class="nav-item" data-page="social"><span>◉</span><small>Social</small></button>
+      <button class="nav-item" data-page="profile"><span>☻</span><small>Profile</small></button>
+    </nav>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
